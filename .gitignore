@@ -1,0 +1,26 @@
+# Node modules
+node_modules/
+
+# Compiled files
+out/
+out-test/
+
+# Package files
+*.vsix
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# VS Code test data
+.vscode-test/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Misc
+.env
+dist/
+build/
